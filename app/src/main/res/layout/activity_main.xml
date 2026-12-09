@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!--
+    Android application prototype - user interface.
+    Adapted from Android Developers' XML layout example (B1.1).
+    Additional guidance: B1.2, B1.3 and B1.4. See Appendix B.1.
+-->
+
+<!-- LinearLayout arranges its child views vertically.
+     The main ID is retained from the generated layout
+     because MainActivity uses it for window insets. -->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- TextView displays the heading at the top of the screen. -->
+    <TextView
+        android:id="@+id/titleText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        android:text="My Items"
+        android:textSize="24sp" />
+
+    <!-- EditText (B1.4) creates an input field
+    allowing the user to enter an item name.
+    The hint describes the expected input.
+    The ID allows MainActivity.java to access the entered text. -->
+    <EditText
+        android:id="@+id/itemInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="45dp"
+        android:hint="Enter item name"
+        android:inputType="text" />
+
+    <!-- Button (B1.1, B1.3) to add item inputted by user to the list.
+       Button behaviour is defined in MainActivity.java. -->
+    <Button android:id="@+id/addButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="8dp"
+        android:text="Add Item"/>
+
+    <!-- ListView displays items using an ArrayAdapter (B1.1, B1.3).
+     Layout weight and height allows the ListView to occupy
+     the remaining available space (B1.2). -->
+    <ListView
+        android:id="@+id/itemListView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_margin="16dp"/>
+
+</LinearLayout>
+
+
+
